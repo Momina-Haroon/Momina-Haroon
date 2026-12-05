@@ -83,13 +83,7 @@ Exploring intelligent AI agents that automate tasks using open-source language m
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Momina-Haroon&show_icons=true&hide_border=true&bg_color=FFF5FC&title_color=B565A7&icon_color=C77DFF&text_color=765477&rank_icon=github" width="95%"/>
 
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Momina-Haroon&layout=compact&hide_border=true&bg_color=FFF5FC&title_color=B565A7&text_color=765477" width="75%"/>
-
-<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=Momina-Haroon&theme=default&hide_border=true&background=FFF5FC&ring=C77DFF&fire=E8A0BF&currStreakLabel=B565A7&sideLabels=9B72AA&currStreakNum=9B59B6&sideNums=B565A7&dates=B39DDB" width="95%"/>
 
